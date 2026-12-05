@@ -4,9 +4,6 @@ Leaf disease classifier trained with transfer learning on PlantVillage (38 class
 
 **Live demo:** https://plant-app-uqx6.onrender.com *(Render free tier; sleeps after inactivity and takes ~1 minute to wake up)*
 
-<!-- Add a screenshot of a correct prediction at results/app_screenshot.png -->
-![App prediction screenshot](results/app_screenshot.png)
-
 ## Results
 
 | Model | Test Accuracy | Total Parameters | Trainable Parameters (Stage 1) | Role |
